@@ -1,0 +1,14 @@
+{
+  "name": "@quatrain/skills-n8n",
+  "version": "1.0.0",
+  "description": "Quatrain n8n CRM Skill",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "@quatrain/skills": "workspace:*",
+    "@quatrain/cli": "workspace:*",
+    "@quatrain/api-client": "workspace:*",
+    "commander": "^11.1.0"
+  }
+}

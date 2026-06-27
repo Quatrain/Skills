@@ -1,0 +1,30 @@
+{
+  "compilerOptions": {
+    "target": "es2022",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "forceConsistentCasingInFileNames": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "types": ["bun-types"],
+
+    "paths": {
+      "@quatrain/skills-google": ["./packages/google/index.ts"],
+      "@quatrain/skills-odoo": ["./packages/odoo/index.ts"],
+      "@quatrain/skills-brevo": ["./packages/brevo/index.ts"],
+      "@quatrain/skills-n8n": ["./packages/n8n/index.ts"],
+      "@quatrain/actions-sync-meetings": ["./actions/sync-meetings/index.ts"],
+      "@quatrain/skills": ["../Core/packages/skills/src/index.ts"],
+      "@quatrain/log": ["../Core/packages/log/src/index.ts"],
+      "@quatrain/core": ["../Core/packages/core/src/index.ts"],
+      "@quatrain/types": ["../Core/packages/types/src/index.ts"],
+      "@quatrain/api-client": ["../Core/packages/api-client/src/index.ts"],
+      "@quatrain/cli": ["../Core/packages/cli/src/index.ts"],
+      "@quatrain/api-xmlrpc": ["../Core/packages/api-xmlrpc/src/index.ts"]
+    }
+  },
+  "include": ["packages/**/*", "actions/**/*", "bin/**/*"]
+}

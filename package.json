@@ -1,0 +1,22 @@
+{
+  "name": "@quatrain/skills-monorepo",
+  "version": "1.0.0",
+  "description": "Quatrain AI Skills Monorepo",
+  "license": "AGPL-3.0-only",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "actions/*",
+    "../Core/packages/*"
+  ],
+  "scripts": {
+    "setup-skills": "./bin/activate_skills.sh",
+    "local-agent": "bun run bin/lm_studio_agent.ts",
+    "publish:package": "bun run bin/publish.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.1",
+    "bun-types": "^1.3.14"
+  }
+}

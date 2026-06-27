@@ -1,0 +1,15 @@
+{
+  "name": "@quatrain/actions-sync-meetings",
+  "version": "1.0.0",
+  "description": "Quatrain Google to Odoo meetings sync action",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "@quatrain/skills": "workspace:*",
+    "@quatrain/cli": "workspace:*",
+    "@quatrain/skills-google": "workspace:*",
+    "@quatrain/skills-odoo": "workspace:*",
+    "commander": "^11.1.0"
+  }
+}

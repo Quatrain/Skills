@@ -1,0 +1,14 @@
+{
+  "name": "@quatrain/skills-google",
+  "version": "1.0.0",
+  "description": "Quatrain Google Calendar Skill",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "@quatrain/skills": "workspace:*",
+    "@quatrain/cli": "workspace:*",
+    "googleapis": "^129.0.0",
+    "commander": "^11.1.0"
+  }
+}
