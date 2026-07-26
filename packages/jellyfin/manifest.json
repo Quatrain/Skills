@@ -2,6 +2,7 @@
   "$schema": "https://schema.quatrain.dev/v1/package-interchange.json",
   "extends": "package.json",
   "id": "@quatrain/skills-jellyfin",
+  "name": "Jellyfin Media Server",
   "icon": "🎵",
   "category": "media",
   "fields": [
