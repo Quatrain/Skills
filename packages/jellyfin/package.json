@@ -1,0 +1,13 @@
+{
+  "name": "@quatrain/skills-jellyfin",
+  "version": "1.0.0",
+  "description": "Quatrain Jellyfin Media Server Skill",
+  "license": "AGPL-3.0-only",
+  "type": "module",
+  "main": "index.ts",
+  "dependencies": {
+    "@quatrain/skills": "workspace:*",
+    "@quatrain/api-client": "workspace:*",
+    "commander": "^11.1.0"
+  }
+}
